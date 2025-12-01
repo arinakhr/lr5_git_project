@@ -9,7 +9,7 @@
 
 
 
-# Новая функция для задания 4
+print("Эта строка изменена В ВЕТКЕ MAIN!")
 def find_same_neighbors(numbers):
     result = []
     for i in range(len(numbers) - 1):
